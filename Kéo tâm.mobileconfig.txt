@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadDisplayName</key>
+            <string>Gia Toc Cam Ung</string>
+            <key>PayloadType</key>
+            <string>com.apple.UniversalAccess</string>
+            <key>PayloadUUID</key>
+            <string>9B2C3D4E-5F6G-7H8I-9J0K-1L2M3N4O5P6Q</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>TouchAccommodationsEnabled</key>
+            <true/>
+            <key>TouchAccommodationsHoldDuration</key>
+            <real>0.0001</real>
+            <key>TouchAccommodationsIgnoreRepeatDuration</key>
+            <real>0.0001</real>
+            <key>TouchAccommodationsTapAssistance</key>
+            <string>FinalTouchLocation</string>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key>
+    <string>Config Keo Tam Pro v1.0</string>
+    <key>PayloadIdentifier</key>
+    <string>com.apple.Aimlock.keotam</string>
+    <key>PayloadOrganization</key>
+    <string>DPI Config</string>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>A1B2C3D4-E5F6-7890-ABCD-EF1234567890</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
